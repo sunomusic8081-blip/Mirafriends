@@ -1,0 +1,1 @@
+MiraDM Revolution 6.0.0 — painel integrado com API central MiraServer 5.3.0

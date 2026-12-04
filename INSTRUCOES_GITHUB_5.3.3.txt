@@ -1,0 +1,9 @@
+MIRAFRIENDS WEB 5.3.3 — PUBLICAÇÃO NO GITHUB
+
+1. Baixe todas as partes ZIP 1, 2 e 3.
+2. Extraia as três partes na MESMA pasta. Quando o Android perguntar, escolha mesclar/manter os arquivos. Os arquivos ficam diretamente na raiz, não dentro de uma subpasta.
+3. Envie o conteúdo extraído para a raiz do repositório GitHub que publica https://mirasite.onrender.com.
+4. Não envie os ZIPs como arquivos do site e não envie o pacote do servidor: o MiraServer existente 5.3.0 continua sendo usado.
+5. Aguarde o deploy do Render. Depois abra o site em uma aba anônima ou limpe os dados/cache do site instalado para renovar a versão PWA.
+
+Cada ZIP contém no máximo 100 arquivos. As partes juntas formam o projeto completo.

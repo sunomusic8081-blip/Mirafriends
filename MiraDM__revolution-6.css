@@ -1,0 +1,17 @@
+/* MiraDM Revolution 6.0 — shared design system for the independent DM client. */
+:root { --dm6-focus:#baa2ff; --dm6-shadow:0 20px 56px rgba(0,0,0,.22); }
+:focus-visible { outline:2px solid var(--dm6-focus); outline-offset:3px; }
+button,a,input,textarea { -webkit-tap-highlight-color:transparent; }
+.topbar,.inbox,.chat,.auth-card,.call-card { backdrop-filter:blur(18px) saturate(125%); }
+.topbar { box-shadow:0 12px 40px rgba(0,0,0,.12); }
+.conversation-list button,.conversation-item,.message-bubble,.user-result { transition:background .18s ease,border-color .18s ease,transform .18s ease; }
+button { transition:filter .18s ease,transform .18s ease,border-color .18s ease; }
+button:active { transform:scale(.985); }
+input:focus-visible,textarea:focus-visible { border-color:var(--dm6-focus); }
+@media(max-width:760px) {
+  .workspace { padding-bottom:env(safe-area-inset-bottom); }
+  .call-panel { padding:12px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after { scroll-behavior:auto!important; animation-duration:.01ms!important; transition-duration:.01ms!important; }
+}

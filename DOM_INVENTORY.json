@@ -1,0 +1,4751 @@
+{
+  "index.html": {
+    "ids": [
+      {
+        "tag": "section",
+        "id": "mf-splash",
+        "class": "mf-splash"
+      },
+      {
+        "tag": "main",
+        "id": "auth-screen",
+        "class": "auth-screen mf-auth-revolution"
+      },
+      {
+        "tag": "h2",
+        "id": "auth-title",
+        "class": ""
+      },
+      {
+        "tag": "p",
+        "id": "auth-subtitle",
+        "class": ""
+      },
+      {
+        "tag": "form",
+        "id": "auth-form",
+        "class": "auth-form mf-auth-form"
+      },
+      {
+        "tag": "input",
+        "id": "auth-username",
+        "class": ""
+      },
+      {
+        "tag": "input",
+        "id": "auth-password",
+        "class": ""
+      },
+      {
+        "tag": "label",
+        "id": "auth-name-wrap",
+        "class": "field mf-auth-field"
+      },
+      {
+        "tag": "input",
+        "id": "auth-name",
+        "class": ""
+      },
+      {
+        "tag": "p",
+        "id": "auth-error",
+        "class": "form-error mf-auth-error"
+      },
+      {
+        "tag": "button",
+        "id": "auth-submit",
+        "class": "button-primary button-wide mf-auth-submit"
+      },
+      {
+        "tag": "button",
+        "id": "auth-export-backup",
+        "class": ""
+      },
+      {
+        "tag": "button",
+        "id": "auth-import-backup",
+        "class": ""
+      },
+      {
+        "tag": "input",
+        "id": "auth-backup-file",
+        "class": ""
+      },
+      {
+        "tag": "div",
+        "id": "server-status",
+        "class": "server-status mf-server-status"
+      },
+      {
+        "tag": "span",
+        "id": "server-status-text",
+        "class": ""
+      },
+      {
+        "tag": "button",
+        "id": "offline-games-button",
+        "class": "offline-entry mf-offline-entry"
+      },
+      {
+        "tag": "main",
+        "id": "miraculous-screen",
+        "class": "miraculous-screen"
+      },
+      {
+        "tag": "aside",
+        "id": "miraculous-selected-preview",
+        "class": "mf-selected-preview"
+      },
+      {
+        "tag": "img",
+        "id": "selected-miraculous-art",
+        "class": ""
+      },
+      {
+        "tag": "strong",
+        "id": "selected-miraculous-title",
+        "class": ""
+      },
+      {
+        "tag": "span",
+        "id": "selected-miraculous-kwami",
+        "class": ""
+      },
+      {
+        "tag": "img",
+        "id": "selected-miraculous-kwami-art",
+        "class": ""
+      },
+      {
+        "tag": "div",
+        "id": "miraculous-selector-scene",
+        "class": "miraculous-selector-scene"
+      },
+      {
+        "tag": "div",
+        "id": "miraculous-hotspots",
+        "class": "miraculous-hotspots"
+      },
+      {
+        "tag": "div",
+        "id": "miraculous-grid",
+        "class": "miraculous-grid"
+      },
+      {
+        "tag": "p",
+        "id": "miraculous-error",
+        "class": "form-error"
+      },
+      {
+        "tag": "button",
+        "id": "cancel-miraculous",
+        "class": "soft-button"
+      },
+      {
+        "tag": "button",
+        "id": "confirm-miraculous",
+        "class": "button-primary"
+      },
+      {
+        "tag": "section",
+        "id": "picker-custom-miraculous",
+        "class": "picker-custom-miraculous"
+      },
+      {
+        "tag": "button",
+        "id": "picker-custom-toggle",
+        "class": "soft-button"
+      },
+      {
+        "tag": "form",
+        "id": "picker-custom-form",
+        "class": "custom-miraculous-form"
+      },
+      {
+        "tag": "p",
+        "id": "picker-custom-error",
+        "class": "form-error"
+      },
+      {
+        "tag": "div",
+        "id": "app-shell",
+        "class": "app-shell"
+      },
+      {
+        "tag": "div",
+        "id": "official-session-banner",
+        "class": "official-session-banner"
+      },
+      {
+        "tag": "button",
+        "id": "official-session-exit",
+        "class": ""
+      },
+      {
+        "tag": "form",
+        "id": "top-search-form",
+        "class": "top-search"
+      },
+      {
+        "tag": "input",
+        "id": "top-search-input",
+        "class": ""
+      },
+      {
+        "tag": "button",
+        "id": "open-notifications",
+        "class": "icon-button notification-trigger"
+      },
+      {
+        "tag": "b",
+        "id": "notification-count",
+        "class": ""
+      },
+      {
+        "tag": "button",
+        "id": "top-avatar",
+        "class": "top-avatar"
+      },
+      {
+        "tag": "span",
+        "id": "top-avatar-letter",
+        "class": ""
+      },
+      {
+        "tag": "div",
+        "id": "sidebar-avatar",
+        "class": "profile-avatar avatar-large"
+      },
+      {
+        "tag": "span",
+        "id": "sidebar-avatar-letter",
+        "class": ""
+      },
+      {
+        "tag": "strong",
+        "id": "sidebar-username",
+        "class": ""
+      },
+      {
+        "tag": "small",
+        "id": "sidebar-handle",
+        "class": ""
+      },
+      {
+        "tag": "b",
+        "id": "message-count",
+        "class": ""
+      },
+      {
+        "tag": "div",
+        "id": "miradm-admin-sidebar-options",
+        "class": "miradm-admin-sidebar-options"
+      },
+      {
+        "tag": "button",
+        "id": "logout-button",
+        "class": "logout-button"
+      },
+      {
+        "tag": "section",
+        "id": "view-home",
+        "class": "view active"
+      },
+      {
+        "tag": "span",
+        "id": "welcome-miraculous",
+        "class": "welcome-miraculous"
+      },
+      {
+        "tag": "h1",
+        "id": "home-title",
+        "class": ""
+      },
+      {
+        "tag": "div",
+        "id": "home-story-rail",
+        "class": "story-rail"
+      },
+      {
+        "tag": "button",
+        "id": "refresh-feed",
+        "class": "soft-button"
+      },
+      {
+        "tag": "div",
+        "id": "feed-list",
+        "class": "feed-list"
+      },
+      {
+        "tag": "div",
+        "id": "suggestions-list",
+        "class": "suggestions-list"
+      },
+      {
+        "tag": "section",
+        "id": "view-explore",
+        "class": "view"
+      },
+      {
+        "tag": "h1",
+        "id": "explore-title",
+        "class": ""
+      },
+      {
+        "tag": "form",
+        "id": "people-search-form",
+        "class": "large-search"
+      },
+      {
+        "tag": "input",
+        "id": "people-search-input",
+        "class": ""
+      },
+      {
+        "tag": "h2",
+        "id": "explore-results-title",
+        "class": ""
+      },
+      {
+        "tag": "div",
+        "id": "people-results",
+        "class": "people-grid"
+      },
+      {
+        "tag": "button",
+        "id": "refresh-holders",
+        "class": "soft-button"
+      },
+      {
+        "tag": "button",
+        "id": "call-mode-voice",
+        "class": "soft-button active"
+      },
+      {
+        "tag": "button",
+        "id": "call-mode-video",
+        "class": "soft-button"
+      },
+      {
+        "tag": "button",
+        "id": "call-selected-miraculous",
+        "class": "soft-button"
+      },
+      {
+        "tag": "button",
+        "id": "call-all-miraculous",
+        "class": "button-primary"
+      },
+      {
+        "tag": "button",
+        "id": "create-custom-miraculous",
+        "class": "soft-button"
+      },
+      {
+        "tag": "button",
+        "id": "create-team-button",
+        "class": "button-primary"
+      },
+      {
+        "tag": "select",
+        "id": "mf-team-select",
+        "class": ""
+      },
+      {
+        "tag": "span",
+        "id": "team-selection-hint",
+        "class": ""
+      },
+      {
+        "tag": "div",
+        "id": "mf-teams-list",
+        "class": "team-members-list"
+      },
+      {
+        "tag": "div",
+        "id": "holder-grid",
+        "class": "holder-grid"
+      },
+      {
+        "tag": "form",
+        "id": "custom-miraculous-form",
+        "class": "custom-miraculous-form"
+      },
+      {
+        "tag": "button",
+        "id": "cancel-custom-miraculous",
+        "class": "soft-button"
+      },
+      {
+        "tag": "p",
+        "id": "custom-miraculous-error",
+        "class": "form-error"
+      },
+      {
+        "tag": "section",
+        "id": "view-stories",
+        "class": "view"
+      },
+      {
+        "tag": "h1",
+        "id": "stories-title",
+        "class": ""
+      },
+      {
+        "tag": "form",
+        "id": "story-form",
+        "class": "media-publish-form"
+      },
+      {
+        "tag": "input",
+        "id": "story-file",
+        "class": ""
+      },
+      {
+        "tag": "input",
+        "id": "story-caption",
+        "class": ""
+      },
+      {
+        "tag": "select",
+        "id": "story-visibility",
+        "class": ""
+      },
+      {
+        "tag": "p",
+        "id": "story-error",
+        "class": "form-error"
+      },
+      {
+        "tag": "div",
+        "id": "story-preview",
+        "class": "story-upload-preview"
+      },
+      {
+        "tag": "button",
+        "id": "refresh-stories",
+        "class": "soft-button"
+      },
+      {
+        "tag": "div",
+        "id": "story-list",
+        "class": "story-grid"
+      },
+      {
+        "tag": "section",
+        "id": "view-videos",
+        "class": "view"
+      },
+      {
+        "tag": "h1",
+        "id": "videos-title",
+        "class": ""
+      },
+      {
+        "tag": "form",
+        "id": "video-form",
+        "class": "media-publish-form"
+      },
+      {
+        "tag": "input",
+        "id": "video-file",
+        "class": ""
+      },
+      {
+        "tag": "textarea",
+        "id": "video-caption",
+        "class": ""
+      },
+      {
+        "tag": "select",
+        "id": "video-visibility",
+        "class": ""
+      },
+      {
+        "tag": "p",
+        "id": "video-error",
+        "class": "form-error"
+      },
+      {
+        "tag": "button",
+        "id": "refresh-videos",
+        "class": "soft-button"
+      },
+      {
+        "tag": "div",
+        "id": "video-feed",
+        "class": "feed-list video-feed"
+      },
+      {
+        "tag": "section",
+        "id": "view-events",
+        "class": "view"
+      },
+      {
+        "tag": "h1",
+        "id": "events-title",
+        "class": ""
+      },
+      {
+        "tag": "form",
+        "id": "event-form",
+        "class": "event-form"
+      },
+      {
+        "tag": "input",
+        "id": "event-title",
+        "class": ""
+      },
+      {
+        "tag": "textarea",
+        "id": "event-description",
+        "class": ""
+      },
+      {
+        "tag": "input",
+        "id": "event-start",
+        "class": ""
+      },
+      {
+        "tag": "input",
+        "id": "event-end",
+        "class": ""
+      },
+      {
+        "tag": "select",
+        "id": "event-visibility",
+        "class": ""
+      },
+      {
+        "tag": "p",
+        "id": "event-error",
+        "class": "form-error"
+      },
+      {
+        "tag": "button",
+        "id": "refresh-events",
+        "class": "soft-button"
+      },
+      {
+        "tag": "div",
+        "id": "event-list",
+        "class": "event-grid"
+      },
+      {
+        "tag": "section",
+        "id": "view-friends",
+        "class": "view"
+      },
+      {
+        "tag": "h1",
+        "id": "friends-title",
+        "class": ""
+      },
+      {
+        "tag": "button",
+        "id": "refresh-friend-requests",
+        "class": "soft-button"
+      },
+      {
+        "tag": "div",
+        "id": "friend-requests-list",
+        "class": "notifications-list"
+      },
+      {
+        "tag": "button",
+        "id": "refresh-friends",
+        "class": "soft-button"
+      },
+      {
+        "tag": "div",
+        "id": "friends-list",
+        "class": "people-grid"
+      },
+      {
+        "tag": "section",
+        "id": "view-messages",
+        "class": "view"
+      },
+      {
+        "tag": "h1",
+        "id": "messages-title",
+        "class": ""
+      },
+      {
+        "tag": "button",
+        "id": "refresh-conversations",
+        "class": "icon-button"
+      },
+      {
+        "tag": "div",
+        "id": "conversation-list",
+        "class": "conversation-list"
+      },
+      {
+        "tag": "section",
+        "id": "chat-panel",
+        "class": "chat-panel"
+      },
+      {
+        "tag": "section",
+        "id": "view-companion",
+        "class": "view"
+      },
+      {
+        "tag": "h1",
+        "id": "companion-title",
+        "class": ""
+      },
+      {
+        "tag": "span",
+        "id": "kwami-stage-custom-sigil",
+        "class": "kwami-custom-sigil"
+      },
+      {
+        "tag": "img",
+        "id": "kwami-companion-image",
+        "class": "kwami-companion-image"
+      },
+      {
+        "tag": "span",
+        "id": "kwami-jewel-label",
+        "class": "section-kicker"
+      },
+      {
+        "tag": "h2",
+        "id": "kwami-name-title",
+        "class": ""
+      },
+      {
+        "tag": "p",
+        "id": "kwami-mode-label",
+        "class": ""
+      },
+      {
+        "tag": "p",
+        "id": "kwami-spontaneous-note",
+        "class": "kwami-spontaneous-note"
+      },
+      {
+        "tag": "section",
+        "id": "kwami-care-card",
+        "class": "kwami-care-card"
+      },
+      {
+        "tag": "h3",
+        "id": "kwami-care-title",
+        "class": ""
+      },
+      {
+        "tag": "p",
+        "id": "kwami-care-description",
+        "class": ""
+      },
+      {
+        "tag": "span",
+        "id": "kwami-care-stage",
+        "class": "kwami-care-stage-badge"
+      },
+      {
+        "tag": "div",
+        "id": "kwami-egg-wrap",
+        "class": "kwami-egg-wrap"
+      },
+      {
+        "tag": "img",
+        "id": "kwami-egg-symbol",
+        "class": ""
+      },
+      {
+        "tag": "span",
+        "id": "kwami-attendance-label",
+        "class": ""
+      },
+      {
+        "tag": "strong",
+        "id": "kwami-attendance-count",
+        "class": ""
+      },
+      {
+        "tag": "span",
+        "id": "kwami-attendance-progress",
+        "class": ""
+      },
+      {
+        "tag": "p",
+        "id": "kwami-care-status",
+        "class": ""
+      },
+      {
+        "tag": "button",
+        "id": "kwami-check-in",
+        "class": "button-primary"
+      },
+      {
+        "tag": "div",
+        "id": "kwami-feed-area",
+        "class": "kwami-feed-area"
+      },
+      {
+        "tag": "img",
+        "id": "kwami-food-image",
+        "class": ""
+      },
+      {
+        "tag": "p",
+        "id": "kwami-feed-status",
+        "class": ""
+      },
+      {
+        "tag": "button",
+        "id": "kwami-feed-button",
+        "class": "soft-button"
+      },
+      {
+        "tag": "section",
+        "id": "kwami-hatch-overlay",
+        "class": "kwami-hatch-overlay"
+      },
+      {
+        "tag": "img",
+        "id": "kwami-hatch-symbol",
+        "class": ""
+      },
+      {
+        "tag": "img",
+        "id": "kwami-hatch-image",
+        "class": ""
+      },
+      {
+        "tag": "h2",
+        "id": "kwami-hatch-title",
+        "class": ""
+      },
+      {
+        "tag": "p",
+        "id": "kwami-hatch-copy",
+        "class": ""
+      },
+      {
+        "tag": "section",
+        "id": "mirax-pre-hatch-card",
+        "class": "mirax-pre-hatch-card"
+      },
+      {
+        "tag": "div",
+        "id": "mirax-chat-history",
+        "class": "mirax-chat-history"
+      },
+      {
+        "tag": "form",
+        "id": "mirax-chat-form",
+        "class": "mirax-chat-form"
+      },
+      {
+        "tag": "input",
+        "id": "mirax-chat-input",
+        "class": ""
+      },
+      {
+        "tag": "button",
+        "id": "kwami-memory-toggle",
+        "class": "soft-button"
+      },
+      {
+        "tag": "div",
+        "id": "kwami-chat-list",
+        "class": "kwami-chat-list"
+      },
+      {
+        "tag": "form",
+        "id": "kwami-chat-form",
+        "class": "kwami-chat-form"
+      },
+      {
+        "tag": "input",
+        "id": "kwami-chat-input",
+        "class": ""
+      },
+      {
+        "tag": "section",
+        "id": "kwami-memory-panel",
+        "class": "kwami-memory-panel"
+      },
+      {
+        "tag": "button",
+        "id": "kwami-memory-close",
+        "class": "soft-button"
+      },
+      {
+        "tag": "form",
+        "id": "kwami-memory-form",
+        "class": ""
+      },
+      {
+        "tag": "input",
+        "id": "kwami-memory-name",
+        "class": ""
+      },
+      {
+        "tag": "textarea",
+        "id": "kwami-memory-preferences",
+        "class": ""
+      },
+      {
+        "tag": "select",
+        "id": "kwami-spontaneous",
+        "class": ""
+      },
+      {
+        "tag": "button",
+        "id": "kwami-memory-export",
+        "class": "soft-button"
+      },
+      {
+        "tag": "button",
+        "id": "kwami-memory-clear",
+        "class": "soft-button danger"
+      },
+      {
+        "tag": "p",
+        "id": "kwami-memory-status",
+        "class": "muted-copy"
+      },
+      {
+        "tag": "section",
+        "id": "view-curiosidades",
+        "class": "view"
+      },
+      {
+        "tag": "h1",
+        "id": "curiosidades-title",
+        "class": ""
+      },
+      {
+        "tag": "p",
+        "id": "curiosities-server-status",
+        "class": ""
+      },
+      {
+        "tag": "button",
+        "id": "refresh-curiosities-status",
+        "class": "soft-button"
+      },
+      {
+        "tag": "section",
+        "id": "view-games",
+        "class": "view"
+      },
+      {
+        "tag": "div",
+        "id": "mg3-library-root",
+        "class": "mg3-library-shell"
+      },
+      {
+        "tag": "h1",
+        "id": "games-title",
+        "class": ""
+      },
+      {
+        "tag": "section",
+        "id": "view-notifications",
+        "class": "view"
+      },
+      {
+        "tag": "h1",
+        "id": "notifications-title",
+        "class": ""
+      },
+      {
+        "tag": "button",
+        "id": "enable-push",
+        "class": "soft-button"
+      },
+      {
+        "tag": "button",
+        "id": "mark-all-read",
+        "class": "soft-button"
+      },
+      {
+        "tag": "p",
+        "id": "push-status",
+        "class": "push-status"
+      },
+      {
+        "tag": "button",
+        "id": "refresh-follow-requests",
+        "class": "soft-button"
+      },
+      {
+        "tag": "div",
+        "id": "follow-requests-list",
+        "class": "notifications-list"
+      },
+      {
+        "tag": "div",
+        "id": "notifications-list",
+        "class": "notifications-list"
+      },
+      {
+        "tag": "section",
+        "id": "view-profile",
+        "class": "view"
+      },
+      {
+        "tag": "h1",
+        "id": "profile-title",
+        "class": ""
+      },
+      {
+        "tag": "div",
+        "id": "profile-cover-art",
+        "class": "profile-cover-art"
+      },
+      {
+        "tag": "div",
+        "id": "profile-avatar",
+        "class": "profile-avatar avatar-profile"
+      },
+      {
+        "tag": "span",
+        "id": "profile-avatar-letter",
+        "class": ""
+      },
+      {
+        "tag": "h2",
+        "id": "profile-display-name",
+        "class": ""
+      },
+      {
+        "tag": "span",
+        "id": "profile-official-badge",
+        "class": "official-account-badge"
+      },
+      {
+        "tag": "span",
+        "id": "profile-handle",
+        "class": ""
+      },
+      {
+        "tag": "p",
+        "id": "profile-bio-display",
+        "class": ""
+      },
+      {
+        "tag": "div",
+        "id": "profile-labels",
+        "class": "profile-labels"
+      },
+      {
+        "tag": "button",
+        "id": "edit-profile-button",
+        "class": "button-primary profile-edit-trigger"
+      },
+      {
+        "tag": "strong",
+        "id": "profile-post-count",
+        "class": ""
+      },
+      {
+        "tag": "strong",
+        "id": "profile-follower-count",
+        "class": ""
+      },
+      {
+        "tag": "strong",
+        "id": "profile-following-count",
+        "class": ""
+      },
+      {
+        "tag": "strong",
+        "id": "profile-miraculous-name",
+        "class": ""
+      },
+      {
+        "tag": "div",
+        "id": "profile-miraculous-gallery",
+        "class": "miraculous-gallery"
+      },
+      {
+        "tag": "section",
+        "id": "profile-editor-area",
+        "class": "profile-edit-card profile-editor-panel"
+      },
+      {
+        "tag": "h2",
+        "id": "profile-editor-title",
+        "class": ""
+      },
+      {
+        "tag": "button",
+        "id": "cancel-profile-edit",
+        "class": "soft-button"
+      },
+      {
+        "tag": "form",
+        "id": "profile-form",
+        "class": "profile-form"
+      },
+      {
+        "tag": "input",
+        "id": "profile-name-input",
+        "class": ""
+      },
+      {
+        "tag": "textarea",
+        "id": "profile-bio-input",
+        "class": ""
+      },
+      {
+        "tag": "input",
+        "id": "profile-avatar-file",
+        "class": ""
+      },
+      {
+        "tag": "input",
+        "id": "profile-banner-file",
+        "class": ""
+      },
+      {
+        "tag": "input",
+        "id": "profile-show-saved",
+        "class": ""
+      },
+      {
+        "tag": "button",
+        "id": "profile-delete-account",
+        "class": "danger profile-delete-button"
+      },
+      {
+        "tag": "p",
+        "id": "profile-error",
+        "class": "form-error"
+      },
+      {
+        "tag": "button",
+        "id": "profile-export-backup",
+        "class": "soft-button"
+      },
+      {
+        "tag": "button",
+        "id": "profile-import-backup",
+        "class": "soft-button"
+      },
+      {
+        "tag": "input",
+        "id": "profile-backup-file",
+        "class": ""
+      },
+      {
+        "tag": "section",
+        "id": "verified-manager",
+        "class": "profile-edit-card verified-manager"
+      },
+      {
+        "tag": "form",
+        "id": "verified-search-form",
+        "class": "large-search"
+      },
+      {
+        "tag": "input",
+        "id": "verified-search-input",
+        "class": ""
+      },
+      {
+        "tag": "div",
+        "id": "verified-search-results",
+        "class": "verified-results"
+      },
+      {
+        "tag": "div",
+        "id": "profile-posts",
+        "class": "feed-list"
+      },
+      {
+        "tag": "span",
+        "id": "app-server-label",
+        "class": ""
+      },
+      {
+        "tag": "button",
+        "id": "mobile-create-button",
+        "class": "mobile-create-button"
+      },
+      {
+        "tag": "button",
+        "id": "mobile-more-button",
+        "class": ""
+      },
+      {
+        "tag": "div",
+        "id": "mobile-more-menu",
+        "class": "mobile-more-menu"
+      },
+      {
+        "tag": "div",
+        "id": "miradm-admin-menu-options",
+        "class": "miradm-more-admin-group"
+      },
+      {
+        "tag": "section",
+        "id": "miradm-fullscreen-layer",
+        "class": "miradm-fullscreen-layer"
+      },
+      {
+        "tag": "iframe",
+        "id": "miradm-fullscreen-frame",
+        "class": ""
+      },
+      {
+        "tag": "aside",
+        "id": "kwami-floating-widget",
+        "class": "kwami-floating-widget"
+      },
+      {
+        "tag": "div",
+        "id": "kwami-float-note",
+        "class": "kwami-float-note"
+      },
+      {
+        "tag": "button",
+        "id": "kwami-float-toggle",
+        "class": "kwami-float-toggle"
+      },
+      {
+        "tag": "span",
+        "id": "kwami-float-custom-sigil",
+        "class": "kwami-custom-sigil"
+      },
+      {
+        "tag": "img",
+        "id": "kwami-float-image",
+        "class": ""
+      },
+      {
+        "tag": "section",
+        "id": "kwami-float-panel",
+        "class": "kwami-float-panel"
+      },
+      {
+        "tag": "strong",
+        "id": "kwami-float-name",
+        "class": ""
+      },
+      {
+        "tag": "small",
+        "id": "kwami-float-personality",
+        "class": ""
+      },
+      {
+        "tag": "button",
+        "id": "kwami-float-close",
+        "class": ""
+      },
+      {
+        "tag": "div",
+        "id": "kwami-float-messages",
+        "class": "kwami-float-messages"
+      },
+      {
+        "tag": "form",
+        "id": "kwami-float-form",
+        "class": ""
+      },
+      {
+        "tag": "input",
+        "id": "kwami-float-input",
+        "class": ""
+      },
+      {
+        "tag": "section",
+        "id": "miraculous-call-overlay",
+        "class": "miraculous-call-overlay"
+      },
+      {
+        "tag": "span",
+        "id": "magic-call-kicker",
+        "class": "section-kicker"
+      },
+      {
+        "tag": "h2",
+        "id": "magic-call-title",
+        "class": ""
+      },
+      {
+        "tag": "p",
+        "id": "magic-call-status",
+        "class": ""
+      },
+      {
+        "tag": "video",
+        "id": "magic-local-video",
+        "class": "magic-local-video"
+      },
+      {
+        "tag": "div",
+        "id": "magic-call-participants",
+        "class": "magic-call-participants"
+      },
+      {
+        "tag": "div",
+        "id": "magic-call-controls",
+        "class": "magic-call-controls"
+      },
+      {
+        "tag": "button",
+        "id": "magic-call-toggle-mic",
+        "class": "soft-button"
+      },
+      {
+        "tag": "button",
+        "id": "magic-call-toggle-camera",
+        "class": "soft-button"
+      },
+      {
+        "tag": "button",
+        "id": "magic-call-switch-camera",
+        "class": "soft-button"
+      },
+      {
+        "tag": "button",
+        "id": "magic-call-accept",
+        "class": "button-primary"
+      },
+      {
+        "tag": "button",
+        "id": "magic-call-decline",
+        "class": "soft-button"
+      },
+      {
+        "tag": "button",
+        "id": "magic-call-end",
+        "class": "call-end-button"
+      },
+      {
+        "tag": "div",
+        "id": "connection-offline-banner",
+        "class": "connection-offline-banner"
+      },
+      {
+        "tag": "button",
+        "id": "offline-retry",
+        "class": ""
+      },
+      {
+        "tag": "section",
+        "id": "creator-modal",
+        "class": "creator-modal"
+      },
+      {
+        "tag": "h2",
+        "id": "creator-modal-title",
+        "class": ""
+      },
+      {
+        "tag": "button",
+        "id": "creator-modal-x",
+        "class": ""
+      },
+      {
+        "tag": "div",
+        "id": "composer-avatar",
+        "class": "profile-avatar"
+      },
+      {
+        "tag": "span",
+        "id": "composer-avatar-letter",
+        "class": ""
+      },
+      {
+        "tag": "strong",
+        "id": "composer-name",
+        "class": ""
+      },
+      {
+        "tag": "form",
+        "id": "post-form",
+        "class": ""
+      },
+      {
+        "tag": "textarea",
+        "id": "post-body",
+        "class": ""
+      },
+      {
+        "tag": "input",
+        "id": "post-image",
+        "class": ""
+      },
+      {
+        "tag": "span",
+        "id": "post-image-name",
+        "class": ""
+      },
+      {
+        "tag": "img",
+        "id": "post-image-preview",
+        "class": "upload-preview"
+      },
+      {
+        "tag": "video",
+        "id": "post-video-preview",
+        "class": "upload-preview"
+      },
+      {
+        "tag": "video",
+        "id": "creator-camera-preview",
+        "class": ""
+      },
+      {
+        "tag": "canvas",
+        "id": "creator-camera-canvas",
+        "class": ""
+      },
+      {
+        "tag": "button",
+        "id": "creator-camera-start",
+        "class": "soft-button"
+      },
+      {
+        "tag": "button",
+        "id": "creator-camera-capture",
+        "class": "soft-button"
+      },
+      {
+        "tag": "button",
+        "id": "creator-record-start",
+        "class": "soft-button"
+      },
+      {
+        "tag": "button",
+        "id": "creator-record-stop",
+        "class": "soft-button"
+      },
+      {
+        "tag": "button",
+        "id": "creator-camera-close",
+        "class": "soft-button"
+      },
+      {
+        "tag": "input",
+        "id": "creator-cover-file",
+        "class": ""
+      },
+      {
+        "tag": "select",
+        "id": "post-visibility",
+        "class": ""
+      },
+      {
+        "tag": "button",
+        "id": "creator-filter-normal",
+        "class": "soft-button active"
+      },
+      {
+        "tag": "button",
+        "id": "creator-filter-bright",
+        "class": "soft-button"
+      },
+      {
+        "tag": "button",
+        "id": "creator-filter-mono",
+        "class": "soft-button"
+      },
+      {
+        "tag": "button",
+        "id": "creator-modal-close",
+        "class": "soft-button creator-close"
+      },
+      {
+        "tag": "p",
+        "id": "post-error",
+        "class": "form-error"
+      },
+      {
+        "tag": "section",
+        "id": "public-profile-modal",
+        "class": "mf-overlay-modal"
+      },
+      {
+        "tag": "div",
+        "id": "public-profile-body",
+        "class": ""
+      },
+      {
+        "tag": "section",
+        "id": "mirax-profile-modal",
+        "class": "mf-overlay-modal"
+      },
+      {
+        "tag": "h2",
+        "id": "mirax-profile-name",
+        "class": ""
+      },
+      {
+        "tag": "p",
+        "id": "mirax-profile-bio",
+        "class": ""
+      },
+      {
+        "tag": "div",
+        "id": "mirax-posts",
+        "class": "feed-list"
+      },
+      {
+        "tag": "section",
+        "id": "mf-timer-modal",
+        "class": "mf-overlay-modal"
+      },
+      {
+        "tag": "div",
+        "id": "mf-timer-display",
+        "class": "mf-timer-display"
+      },
+      {
+        "tag": "input",
+        "id": "mf-timer-minutes",
+        "class": ""
+      },
+      {
+        "tag": "input",
+        "id": "mf-timer-seconds",
+        "class": ""
+      },
+      {
+        "tag": "button",
+        "id": "mf-timer-start",
+        "class": "button-primary"
+      },
+      {
+        "tag": "button",
+        "id": "mf-timer-pause",
+        "class": "soft-button"
+      },
+      {
+        "tag": "button",
+        "id": "mf-timer-reset",
+        "class": "soft-button"
+      },
+      {
+        "tag": "p",
+        "id": "mf-timer-status",
+        "class": "muted-copy"
+      },
+      {
+        "tag": "section",
+        "id": "story-viewer",
+        "class": "story-viewer"
+      },
+      {
+        "tag": "button",
+        "id": "story-viewer-close",
+        "class": "story-viewer-close"
+      },
+      {
+        "tag": "button",
+        "id": "story-viewer-prev",
+        "class": "story-viewer-arrow prev"
+      },
+      {
+        "tag": "div",
+        "id": "story-viewer-content",
+        "class": "story-viewer-content"
+      },
+      {
+        "tag": "button",
+        "id": "story-viewer-next",
+        "class": "story-viewer-arrow next"
+      },
+      {
+        "tag": "section",
+        "id": "backup-restore-modal",
+        "class": "backup-restore-modal"
+      },
+      {
+        "tag": "h2",
+        "id": "backup-restore-title",
+        "class": ""
+      },
+      {
+        "tag": "input",
+        "id": "backup-password",
+        "class": ""
+      },
+      {
+        "tag": "p",
+        "id": "backup-restore-error",
+        "class": "form-error"
+      },
+      {
+        "tag": "button",
+        "id": "backup-restore-confirm",
+        "class": "button-primary"
+      },
+      {
+        "tag": "button",
+        "id": "backup-restore-later",
+        "class": "soft-button"
+      },
+      {
+        "tag": "div",
+        "id": "report-modal",
+        "class": "report-modal"
+      },
+      {
+        "tag": "form",
+        "id": "report-form",
+        "class": "report-dialog"
+      },
+      {
+        "tag": "button",
+        "id": "report-close",
+        "class": "report-close"
+      },
+      {
+        "tag": "select",
+        "id": "report-reason",
+        "class": ""
+      },
+      {
+        "tag": "textarea",
+        "id": "report-details",
+        "class": ""
+      },
+      {
+        "tag": "p",
+        "id": "report-error",
+        "class": "form-error"
+      },
+      {
+        "tag": "div",
+        "id": "toast",
+        "class": "toast"
+      }
+    ],
+    "forms": [
+      {
+        "id": "auth-form",
+        "class": "auth-form mf-auth-form"
+      },
+      {
+        "id": "picker-custom-form",
+        "class": "custom-miraculous-form"
+      },
+      {
+        "id": "top-search-form",
+        "class": "top-search"
+      },
+      {
+        "id": "people-search-form",
+        "class": "large-search"
+      },
+      {
+        "id": "custom-miraculous-form",
+        "class": "custom-miraculous-form"
+      },
+      {
+        "id": "story-form",
+        "class": "media-publish-form"
+      },
+      {
+        "id": "video-form",
+        "class": "media-publish-form"
+      },
+      {
+        "id": "event-form",
+        "class": "event-form"
+      },
+      {
+        "id": "mirax-chat-form",
+        "class": "mirax-chat-form"
+      },
+      {
+        "id": "kwami-chat-form",
+        "class": "kwami-chat-form"
+      },
+      {
+        "id": "kwami-memory-form",
+        "class": ""
+      },
+      {
+        "id": "profile-form",
+        "class": "profile-form"
+      },
+      {
+        "id": "verified-search-form",
+        "class": "large-search"
+      },
+      {
+        "id": "kwami-float-form",
+        "class": ""
+      },
+      {
+        "id": "post-form",
+        "class": ""
+      },
+      {
+        "id": "report-form",
+        "class": "report-dialog"
+      }
+    ],
+    "buttons": [
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Ativar modo claro",
+        "title": null,
+        "type": "button",
+        "text": "☼ Modo claro"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Entrar"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Criar conta"
+      },
+      {
+        "id": "auth-submit",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "submit",
+        "text": "Entrar na minha conta ↗"
+      },
+      {
+        "id": "auth-export-backup",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Exportar minha conta"
+      },
+      {
+        "id": "auth-import-backup",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Importar minha conta"
+      },
+      {
+        "id": "offline-games-button",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "✦ Explorar MiraGames offline ↗"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Selecionar Miraculous Joaninha",
+        "title": "Joaninha",
+        "type": "button",
+        "text": "Joaninha"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Selecionar Miraculous Gato",
+        "title": "Gato",
+        "type": "button",
+        "text": "Gato"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Selecionar Miraculous Raposa",
+        "title": "Raposa",
+        "type": "button",
+        "text": "Raposa"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Selecionar Miraculous Tartaruga",
+        "title": "Tartaruga",
+        "type": "button",
+        "text": "Tartaruga"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Selecionar Miraculous Abelha",
+        "title": "Abelha",
+        "type": "button",
+        "text": "Abelha"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Selecionar Miraculous Borboleta",
+        "title": "Borboleta",
+        "type": "button",
+        "text": "Borboleta"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Selecionar Miraculous Pavao",
+        "title": "Pavao",
+        "type": "button",
+        "text": "Pavao"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Selecionar Miraculous Serpente",
+        "title": "Serpente",
+        "type": "button",
+        "text": "Serpente"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Selecionar Miraculous Dragao",
+        "title": "Dragao",
+        "type": "button",
+        "text": "Dragao"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Selecionar Miraculous Cavalo",
+        "title": "Cavalo",
+        "type": "button",
+        "text": "Cavalo"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Selecionar Miraculous Coelho",
+        "title": "Coelho",
+        "type": "button",
+        "text": "Coelho"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Selecionar Miraculous Rato",
+        "title": "Rato",
+        "type": "button",
+        "text": "Rato"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Selecionar Miraculous Boi",
+        "title": "Boi",
+        "type": "button",
+        "text": "Boi"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Selecionar Miraculous Tigre",
+        "title": "Tigre",
+        "type": "button",
+        "text": "Tigre"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Selecionar Miraculous Porco",
+        "title": "Porco",
+        "type": "button",
+        "text": "Porco"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Selecionar Miraculous Cao",
+        "title": "Cao",
+        "type": "button",
+        "text": "Cao"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Selecionar Miraculous Galo",
+        "title": "Galo",
+        "type": "button",
+        "text": "Galo"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Selecionar Miraculous Cabra",
+        "title": "Cabra",
+        "type": "button",
+        "text": "Cabra"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Selecionar Miraculous Macaco",
+        "title": "Macaco",
+        "type": "button",
+        "text": "Macaco"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Joaninha Criação · sorte"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Gato Destruição · renascimento"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Raposa Ilusão · astúcia"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Tartaruga Proteção · defesa"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Abelha Imobilização · precisão"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Borboleta Emoção · conexão"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Pavão Criação · sentimentos"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Serpente Segunda chance · tempo"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Dragão Transformação · elementos"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Cavalo Viagem · espaço"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Coelho Tempo · caminhos"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Rato Multiplicação · união"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Boi Resistência · firmeza"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Tigre Força · impacto"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Porco Alegria · desejo"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Cão Rastreamento · lealdade"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Galo Talento · escolha"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Cabra Criação · imaginação"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Macaco Interrupção · surpresa"
+      },
+      {
+        "id": "cancel-miraculous",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Voltar"
+      },
+      {
+        "id": "confirm-miraculous",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Confirmar Miraculous ↗"
+      },
+      {
+        "id": "picker-custom-toggle",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "＋ Criar Miraculous personalizado"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "submit",
+        "text": "Criar e continuar"
+      },
+      {
+        "id": "official-session-exit",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Voltar à minha conta"
+      },
+      {
+        "id": "open-notifications",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Notificações",
+        "title": null,
+        "type": "button",
+        "text": "♧ 0"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Ativar modo claro",
+        "title": "Alternar tema",
+        "type": "button",
+        "text": "☼"
+      },
+      {
+        "id": "top-avatar",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Abrir meu perfil",
+        "title": null,
+        "type": "button",
+        "text": "M"
+      },
+      {
+        "id": null,
+        "data_nav": "profile",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Ver meu perfil ↗"
+      },
+      {
+        "id": null,
+        "data_nav": "home",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "⌂ Início"
+      },
+      {
+        "id": null,
+        "data_nav": "explore",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "⌕ Explorar"
+      },
+      {
+        "id": null,
+        "data_nav": "messages",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "◇ Mensagens 0"
+      },
+      {
+        "id": null,
+        "data_nav": "friends",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "♡ Amigos"
+      },
+      {
+        "id": null,
+        "data_nav": "companion",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "✧ Meu Kwami"
+      },
+      {
+        "id": null,
+        "data_nav": "curiosidades",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "⌬ Curiosidades"
+      },
+      {
+        "id": null,
+        "data_nav": "games",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "▧ MiraGames"
+      },
+      {
+        "id": null,
+        "data_nav": "notifications",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "♧ Notificações"
+      },
+      {
+        "id": null,
+        "data_nav": "stories",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "◌ MiraStorys"
+      },
+      {
+        "id": null,
+        "data_nav": "videos",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "▶ MiraVídeos"
+      },
+      {
+        "id": null,
+        "data_nav": "events",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "⌖ MiraEventos"
+      },
+      {
+        "id": null,
+        "data_nav": "profile",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "◎ Meu perfil"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "◈ Visão geral"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "♙ Usuários"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "✧ Etiquetas"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "✦ Contas oficiais"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "✧ Configurar Mirax"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "⚑ Denúncias"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "✧ Miraculous"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "▧ MiraGames"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "◉ Chamadas"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "⌁ Auditoria"
+      },
+      {
+        "id": "logout-button",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "↪ Sair da conta"
+      },
+      {
+        "id": null,
+        "data_nav": "stories",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Abrir Storys ↗"
+      },
+      {
+        "id": null,
+        "data_nav": "videos",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "▶ MiraVídeos Explore vídeos"
+      },
+      {
+        "id": null,
+        "data_nav": "events",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "⌖ MiraEventos Encontre eventos"
+      },
+      {
+        "id": null,
+        "data_nav": "stories",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "◌ Publicar Story Compartilhe um momento"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "＋ Criar publicação"
+      },
+      {
+        "id": "refresh-feed",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "↻ Atualizar"
+      },
+      {
+        "id": null,
+        "data_nav": "explore",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Descobrir mais pessoas ↗"
+      },
+      {
+        "id": null,
+        "data_nav": "explore",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Explorar comunidade ↗"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "submit",
+        "text": "Buscar"
+      },
+      {
+        "id": "refresh-holders",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "↻ Atualizar"
+      },
+      {
+        "id": "call-mode-voice",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "☎ Voz"
+      },
+      {
+        "id": "call-mode-video",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "▣ Vídeo"
+      },
+      {
+        "id": "call-selected-miraculous",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "◉ Chamar selecionados (0)"
+      },
+      {
+        "id": "call-all-miraculous",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "✦ Chamar portadores da seleção"
+      },
+      {
+        "id": "create-custom-miraculous",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "＋ Criar Miraculous personalizado"
+      },
+      {
+        "id": "create-team-button",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "＋ Criar equipe"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "submit",
+        "text": "Criar e vincular"
+      },
+      {
+        "id": "cancel-custom-miraculous",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Cancelar"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "submit",
+        "text": "Publicar Story ↗"
+      },
+      {
+        "id": "refresh-stories",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "↻ Atualizar"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "submit",
+        "text": "Publicar vídeo ↗"
+      },
+      {
+        "id": "refresh-videos",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "↻ Atualizar"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "submit",
+        "text": "Criar evento ↗"
+      },
+      {
+        "id": "refresh-events",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "↻ Atualizar"
+      },
+      {
+        "id": "refresh-friend-requests",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "↻ Atualizar"
+      },
+      {
+        "id": "refresh-friends",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "↻ Atualizar"
+      },
+      {
+        "id": "refresh-conversations",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Atualizar conversas",
+        "title": null,
+        "type": "button",
+        "text": "↻"
+      },
+      {
+        "id": null,
+        "data_nav": "explore",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Encontrar pessoas ↗"
+      },
+      {
+        "id": "kwami-check-in",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "✦ Marcar presença"
+      },
+      {
+        "id": "kwami-feed-button",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "♡ Alimentar meu Kwami"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Conhecer meu Kwami ✦"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Ver perfil"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "submit",
+        "text": "Enviar ↗"
+      },
+      {
+        "id": "kwami-memory-toggle",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Memória e preferências"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "submit",
+        "text": "Enviar ↗"
+      },
+      {
+        "id": "kwami-memory-close",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Fechar"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "submit",
+        "text": "Salvar memória"
+      },
+      {
+        "id": "kwami-memory-export",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Exportar"
+      },
+      {
+        "id": "kwami-memory-clear",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Apagar memória"
+      },
+      {
+        "id": "refresh-curiosities-status",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "↻ Verificar agora"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Jogar ↗"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Jogar ↗"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Jogar ↗"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Jogar ↗"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Jogar ↗"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Jogar ↗"
+      },
+      {
+        "id": "enable-push",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "♧ Ativar notificações no aparelho"
+      },
+      {
+        "id": "mark-all-read",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Marcar tudo como lido"
+      },
+      {
+        "id": "refresh-follow-requests",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Atualizar"
+      },
+      {
+        "id": "edit-profile-button",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "✎ Editar perfil"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Trocar Miraculous ↗"
+      },
+      {
+        "id": "cancel-profile-edit",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Cancelar"
+      },
+      {
+        "id": "profile-delete-account",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Excluir minha conta"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "submit",
+        "text": "Salvar perfil ↗"
+      },
+      {
+        "id": "profile-export-backup",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Exportar minha conta"
+      },
+      {
+        "id": "profile-import-backup",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Importar minha conta"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "submit",
+        "text": "Pesquisar"
+      },
+      {
+        "id": null,
+        "data_nav": "home",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "⌂ Início"
+      },
+      {
+        "id": null,
+        "data_nav": "explore",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "⌕ Explorar"
+      },
+      {
+        "id": "mobile-create-button",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Abrir câmera e criar publicação",
+        "title": null,
+        "type": "button",
+        "text": "＋ Criar"
+      },
+      {
+        "id": null,
+        "data_nav": "messages",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "◇ Mensagens"
+      },
+      {
+        "id": "mobile-more-button",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "⌘ Mais"
+      },
+      {
+        "id": null,
+        "data_nav": "companion",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "✧ Meu Kwami / Mirax"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "✦ Perfil do Mirax"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "◷ Cronômetro"
+      },
+      {
+        "id": null,
+        "data_nav": "friends",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "♡ Amigos"
+      },
+      {
+        "id": null,
+        "data_nav": "games",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "▧ MiraGames"
+      },
+      {
+        "id": null,
+        "data_nav": "notifications",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "♧ Notificações"
+      },
+      {
+        "id": null,
+        "data_nav": "stories",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "◌ MiraStorys"
+      },
+      {
+        "id": null,
+        "data_nav": "videos",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "▶ MiraVídeos"
+      },
+      {
+        "id": null,
+        "data_nav": "events",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "⌖ MiraEventos"
+      },
+      {
+        "id": null,
+        "data_nav": "curiosidades",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "⌬ Curiosidades"
+      },
+      {
+        "id": null,
+        "data_nav": "profile",
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "◎ Meu perfil"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "◈ Visão geral"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "♙ Usuários"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "✧ Etiquetas"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "✦ Contas oficiais"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "✧ Configurar Mirax"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "⚑ Denúncias"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "✧ Miraculous"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "▧ MiraGames"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "◉ Chamadas"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "⌁ Auditoria"
+      },
+      {
+        "id": null,
+        "data_nav": "home",
+        "data_action": null,
+        "aria_label": null,
+        "title": "Início",
+        "type": "button",
+        "text": "⌂ Início"
+      },
+      {
+        "id": null,
+        "data_nav": "explore",
+        "data_action": null,
+        "aria_label": null,
+        "title": "Explorar",
+        "type": "button",
+        "text": "⌕ Explorar"
+      },
+      {
+        "id": null,
+        "data_nav": "messages",
+        "data_action": null,
+        "aria_label": null,
+        "title": "Mensagens",
+        "type": "button",
+        "text": "◇ Chat"
+      },
+      {
+        "id": null,
+        "data_nav": "companion",
+        "data_action": null,
+        "aria_label": null,
+        "title": "Meu Kwami",
+        "type": "button",
+        "text": "✧ Kwami"
+      },
+      {
+        "id": null,
+        "data_nav": "games",
+        "data_action": null,
+        "aria_label": null,
+        "title": "MiraGames",
+        "type": "button",
+        "text": "▧ Jogos"
+      },
+      {
+        "id": null,
+        "data_nav": "curiosidades",
+        "data_action": null,
+        "aria_label": null,
+        "title": "Curiosidades",
+        "type": "button",
+        "text": "⌬ Info"
+      },
+      {
+        "id": null,
+        "data_nav": "notifications",
+        "data_action": null,
+        "aria_label": null,
+        "title": "Notificações",
+        "type": "button",
+        "text": "♧ Avisos"
+      },
+      {
+        "id": "kwami-float-toggle",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Conversar com seu Kwami",
+        "title": null,
+        "type": "button",
+        "text": "✦"
+      },
+      {
+        "id": "kwami-float-close",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Fechar conversa",
+        "title": null,
+        "type": "button",
+        "text": "×"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "submit",
+        "text": "↗"
+      },
+      {
+        "id": "magic-call-toggle-mic",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Microfone ligado"
+      },
+      {
+        "id": "magic-call-toggle-camera",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Câmera ligada"
+      },
+      {
+        "id": "magic-call-switch-camera",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Trocar câmera"
+      },
+      {
+        "id": "magic-call-accept",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Atender"
+      },
+      {
+        "id": "magic-call-decline",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Recusar"
+      },
+      {
+        "id": "magic-call-end",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Encerrar chamada"
+      },
+      {
+        "id": "offline-retry",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Tentar reconectar"
+      },
+      {
+        "id": "creator-modal-x",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Fechar",
+        "title": null,
+        "type": "button",
+        "text": "×"
+      },
+      {
+        "id": "creator-camera-start",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Abrir câmera"
+      },
+      {
+        "id": "creator-camera-capture",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Capturar foto"
+      },
+      {
+        "id": "creator-record-start",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Gravar vídeo"
+      },
+      {
+        "id": "creator-record-stop",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Parar gravação"
+      },
+      {
+        "id": "creator-camera-close",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Fechar câmera"
+      },
+      {
+        "id": "creator-filter-normal",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Normal"
+      },
+      {
+        "id": "creator-filter-bright",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Brilho"
+      },
+      {
+        "id": "creator-filter-mono",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "P&B"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "submit",
+        "text": "Publicar ↗"
+      },
+      {
+        "id": "creator-modal-close",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Fechar"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Fechar",
+        "title": null,
+        "type": "button",
+        "text": "×"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Fechar",
+        "title": null,
+        "type": "button",
+        "text": "×"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Fechar",
+        "title": null,
+        "type": "button",
+        "text": "×"
+      },
+      {
+        "id": "mf-timer-start",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Iniciar"
+      },
+      {
+        "id": "mf-timer-pause",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Pausar"
+      },
+      {
+        "id": "mf-timer-reset",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Reiniciar"
+      },
+      {
+        "id": "story-viewer-close",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Fechar Story",
+        "title": null,
+        "type": "button",
+        "text": "×"
+      },
+      {
+        "id": "story-viewer-prev",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Story anterior",
+        "title": null,
+        "type": "button",
+        "text": "‹"
+      },
+      {
+        "id": "story-viewer-next",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Próximo Story",
+        "title": null,
+        "type": "button",
+        "text": "›"
+      },
+      {
+        "id": "backup-restore-confirm",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Restaurar backup"
+      },
+      {
+        "id": "backup-restore-later",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Fazer isso depois"
+      },
+      {
+        "id": "report-close",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Fechar",
+        "title": null,
+        "type": "button",
+        "text": "×"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "submit",
+        "text": "Enviar denúncia ↗"
+      }
+    ],
+    "navigation_targets": [
+      "companion",
+      "curiosidades",
+      "events",
+      "explore",
+      "friends",
+      "games",
+      "home",
+      "messages",
+      "notifications",
+      "profile",
+      "stories",
+      "videos"
+    ],
+    "headings": [
+      {
+        "tag": "h1",
+        "id": null,
+        "text": "Seu próximo capítulo começa aqui."
+      },
+      {
+        "tag": "h2",
+        "id": "auth-title",
+        "text": "Seu universo está esperando."
+      },
+      {
+        "tag": "h1",
+        "id": null,
+        "text": "Qual será o seu Miraculous?"
+      },
+      {
+        "tag": "h1",
+        "id": "home-title",
+        "text": "Seu mundo fica mais incrível quando é compartilhado."
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Momentos recentes"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Compartilhe seu próximo momento"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Feed da comunidade"
+      },
+      {
+        "tag": "h3",
+        "id": null,
+        "text": "Pessoas para conhecer"
+      },
+      {
+        "tag": "h3",
+        "id": null,
+        "text": "Conexões que viram histórias."
+      },
+      {
+        "tag": "h1",
+        "id": "explore-title",
+        "text": "Explore a comunidade"
+      },
+      {
+        "tag": "h2",
+        "id": "explore-results-title",
+        "text": "Sugestões para você"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Grade dos 19 Miraculous"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Selecionar Equipe"
+      },
+      {
+        "tag": "h1",
+        "id": "stories-title",
+        "text": "MiraStorys"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Stories da comunidade"
+      },
+      {
+        "tag": "h1",
+        "id": "videos-title",
+        "text": "Vídeos da comunidade"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Feed de vídeos"
+      },
+      {
+        "tag": "h1",
+        "id": "events-title",
+        "text": "MiraEventos"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Organizar um evento"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Próximos eventos"
+      },
+      {
+        "tag": "h1",
+        "id": "friends-title",
+        "text": "Amigos"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Solicitações recebidas"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Seus amigos"
+      },
+      {
+        "tag": "h1",
+        "id": "messages-title",
+        "text": "Mensagens"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Conversas"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Escolha uma conversa"
+      },
+      {
+        "tag": "h1",
+        "id": "companion-title",
+        "text": "Meu Kwami"
+      },
+      {
+        "tag": "h2",
+        "id": "kwami-name-title",
+        "text": "Seu Kwami"
+      },
+      {
+        "tag": "h3",
+        "id": "kwami-care-title",
+        "text": "O nascimento do seu Kwami"
+      },
+      {
+        "tag": "h2",
+        "id": "kwami-hatch-title",
+        "text": "Seu Kwami nasceu!"
+      },
+      {
+        "tag": "h3",
+        "id": null,
+        "text": "Converse com Mirax"
+      },
+      {
+        "tag": "h3",
+        "id": null,
+        "text": "Memória do companheiro"
+      },
+      {
+        "tag": "h1",
+        "id": "curiosidades-title",
+        "text": "Curiosidades"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Guardião das Publicações"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Os 19 Miraculous"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Companheiro Kwami"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "MiraGames 3D"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Notificações"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Chamadas Miraculous"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Conexão com o BIG UPDATE"
+      },
+      {
+        "tag": "h1",
+        "id": "games-title",
+        "text": "MiraGames 3D"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Miraculous: Paris Life"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Miraculous: O Segredo dos Kwamis"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Miraculous: Academia dos Portadores"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Miraculous: Guardiões de Paris"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Miraculous: Ilha da Maré Muda"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Miraculous: Meu Mundo Mágico"
+      },
+      {
+        "tag": "h1",
+        "id": "notifications-title",
+        "text": "Notificações"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Suas atualizações"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Solicitações para seguir"
+      },
+      {
+        "tag": "h1",
+        "id": "profile-title",
+        "text": "Meu perfil"
+      },
+      {
+        "tag": "h2",
+        "id": "profile-display-name",
+        "text": "Meu perfil"
+      },
+      {
+        "tag": "h2",
+        "id": "profile-editor-title",
+        "text": "Editar perfil"
+      },
+      {
+        "tag": "h3",
+        "id": null,
+        "text": "Backup da sua conta"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Gerenciar selo verificado"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Minhas publicações"
+      },
+      {
+        "tag": "h2",
+        "id": "magic-call-title",
+        "text": "Chamada em andamento"
+      },
+      {
+        "tag": "h2",
+        "id": "creator-modal-title",
+        "text": "Criar publicação"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Perfil do portador"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Perfil oficial"
+      },
+      {
+        "tag": "h2",
+        "id": "mirax-profile-name",
+        "text": "Mirax"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Cronômetro"
+      },
+      {
+        "tag": "h2",
+        "id": "backup-restore-title",
+        "text": "Encontramos um backup da sua conta. Deseja restaurar seus dados?"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Enviar denúncia"
+      }
+    ],
+    "counts": {
+      "ids": 304,
+      "forms": 16,
+      "buttons": 201,
+      "navigation_targets": 12
+    }
+  },
+  "MiraDM__index.html": {
+    "ids": [
+      {
+        "tag": "main",
+        "id": "auth-screen",
+        "class": "auth-screen"
+      },
+      {
+        "tag": "form",
+        "id": "login-form",
+        "class": ""
+      },
+      {
+        "tag": "input",
+        "id": "username",
+        "class": ""
+      },
+      {
+        "tag": "input",
+        "id": "password",
+        "class": ""
+      },
+      {
+        "tag": "p",
+        "id": "login-error",
+        "class": "error"
+      },
+      {
+        "tag": "button",
+        "id": "login-button",
+        "class": "primary full"
+      },
+      {
+        "tag": "div",
+        "id": "server-health",
+        "class": "health"
+      },
+      {
+        "tag": "main",
+        "id": "app",
+        "class": "app"
+      },
+      {
+        "tag": "span",
+        "id": "connection",
+        "class": "connection"
+      },
+      {
+        "tag": "button",
+        "id": "refresh-all",
+        "class": "icon-button"
+      },
+      {
+        "tag": "button",
+        "id": "profile-button",
+        "class": "profile-button"
+      },
+      {
+        "tag": "span",
+        "id": "profile-avatar",
+        "class": ""
+      },
+      {
+        "tag": "span",
+        "id": "profile-name",
+        "class": ""
+      },
+      {
+        "tag": "button",
+        "id": "logout",
+        "class": "icon-button"
+      },
+      {
+        "tag": "span",
+        "id": "unread-count",
+        "class": "count"
+      },
+      {
+        "tag": "input",
+        "id": "conversation-search",
+        "class": ""
+      },
+      {
+        "tag": "form",
+        "id": "user-search-form",
+        "class": ""
+      },
+      {
+        "tag": "input",
+        "id": "user-search",
+        "class": ""
+      },
+      {
+        "tag": "div",
+        "id": "user-results",
+        "class": "user-results"
+      },
+      {
+        "tag": "button",
+        "id": "refresh-conversations",
+        "class": ""
+      },
+      {
+        "tag": "nav",
+        "id": "conversation-list",
+        "class": "conversation-list"
+      },
+      {
+        "tag": "div",
+        "id": "chat-empty",
+        "class": "chat-empty"
+      },
+      {
+        "tag": "div",
+        "id": "chat-view",
+        "class": "chat-view"
+      },
+      {
+        "tag": "div",
+        "id": "chat-user-avatar",
+        "class": "chat-avatar"
+      },
+      {
+        "tag": "strong",
+        "id": "chat-user-name",
+        "class": ""
+      },
+      {
+        "tag": "small",
+        "id": "chat-user-status",
+        "class": ""
+      },
+      {
+        "tag": "button",
+        "id": "start-voice-call",
+        "class": "icon-button"
+      },
+      {
+        "tag": "button",
+        "id": "start-video-call",
+        "class": "icon-button"
+      },
+      {
+        "tag": "button",
+        "id": "chat-refresh",
+        "class": "icon-button"
+      },
+      {
+        "tag": "div",
+        "id": "chat-messages",
+        "class": "chat-messages"
+      },
+      {
+        "tag": "div",
+        "id": "attachment-preview",
+        "class": "attachment-preview"
+      },
+      {
+        "tag": "span",
+        "id": "attachment-name",
+        "class": ""
+      },
+      {
+        "tag": "button",
+        "id": "remove-attachment",
+        "class": ""
+      },
+      {
+        "tag": "form",
+        "id": "message-form",
+        "class": "composer"
+      },
+      {
+        "tag": "input",
+        "id": "message-file",
+        "class": ""
+      },
+      {
+        "tag": "textarea",
+        "id": "message-input",
+        "class": ""
+      },
+      {
+        "tag": "button",
+        "id": "record-audio",
+        "class": "record-button"
+      },
+      {
+        "tag": "button",
+        "id": "send-button",
+        "class": "send-button"
+      },
+      {
+        "tag": "section",
+        "id": "call-panel",
+        "class": "call-panel"
+      },
+      {
+        "tag": "h2",
+        "id": "call-title",
+        "class": ""
+      },
+      {
+        "tag": "p",
+        "id": "call-status",
+        "class": ""
+      },
+      {
+        "tag": "video",
+        "id": "remote-call-media",
+        "class": ""
+      },
+      {
+        "tag": "video",
+        "id": "local-call-media",
+        "class": ""
+      },
+      {
+        "tag": "div",
+        "id": "incoming-call-actions",
+        "class": "call-actions"
+      },
+      {
+        "tag": "button",
+        "id": "accept-call",
+        "class": "call-accept"
+      },
+      {
+        "tag": "button",
+        "id": "decline-call",
+        "class": "call-decline"
+      },
+      {
+        "tag": "div",
+        "id": "active-call-actions",
+        "class": "call-actions"
+      },
+      {
+        "tag": "button",
+        "id": "toggle-mic",
+        "class": ""
+      },
+      {
+        "tag": "button",
+        "id": "toggle-camera",
+        "class": ""
+      },
+      {
+        "tag": "button",
+        "id": "end-call",
+        "class": "call-decline"
+      },
+      {
+        "tag": "div",
+        "id": "toast",
+        "class": "toast"
+      }
+    ],
+    "forms": [
+      {
+        "id": "login-form",
+        "class": ""
+      },
+      {
+        "id": "user-search-form",
+        "class": ""
+      },
+      {
+        "id": "message-form",
+        "class": "composer"
+      }
+    ],
+    "buttons": [
+      {
+        "id": "login-button",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "submit",
+        "text": "Entrar ↗"
+      },
+      {
+        "id": "refresh-all",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": "Atualizar",
+        "type": "button",
+        "text": "↻"
+      },
+      {
+        "id": "profile-button",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "M Portador"
+      },
+      {
+        "id": "logout",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": "Sair",
+        "type": "button",
+        "text": "⇥"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Buscar",
+        "title": null,
+        "type": "submit",
+        "text": "↗"
+      },
+      {
+        "id": "refresh-conversations",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Atualizar"
+      },
+      {
+        "id": "start-voice-call",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": "Chamada de voz",
+        "type": "button",
+        "text": "☎"
+      },
+      {
+        "id": "start-video-call",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": "Chamada de vídeo",
+        "type": "button",
+        "text": "▣"
+      },
+      {
+        "id": "chat-refresh",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": "Atualizar conversa",
+        "type": "button",
+        "text": "↻"
+      },
+      {
+        "id": "remove-attachment",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": "Remover imagem",
+        "title": null,
+        "type": "button",
+        "text": "×"
+      },
+      {
+        "id": "record-audio",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Gravar áudio"
+      },
+      {
+        "id": "send-button",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "submit",
+        "text": "Enviar ↗"
+      },
+      {
+        "id": "accept-call",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Atender"
+      },
+      {
+        "id": "decline-call",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Recusar"
+      },
+      {
+        "id": "toggle-mic",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Microfone"
+      },
+      {
+        "id": "toggle-camera",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Câmera"
+      },
+      {
+        "id": "end-call",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "Encerrar"
+      }
+    ],
+    "navigation_targets": [],
+    "headings": [
+      {
+        "tag": "h1",
+        "id": null,
+        "text": "Mensagens que aproximam."
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Entrar no MiraDM"
+      },
+      {
+        "tag": "h1",
+        "id": null,
+        "text": "Conversas"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Nova conversa"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Suas conversas, em um só lugar."
+      },
+      {
+        "tag": "h2",
+        "id": "call-title",
+        "text": "Chamada"
+      }
+    ],
+    "counts": {
+      "ids": 51,
+      "forms": 3,
+      "buttons": 17,
+      "navigation_targets": 0
+    }
+  },
+  "MiraDM__admin__index.html": {
+    "ids": [
+      {
+        "tag": "button",
+        "id": "back-to-mirafriends",
+        "class": "button"
+      },
+      {
+        "tag": "span",
+        "id": "connection-status",
+        "class": "status"
+      },
+      {
+        "tag": "span",
+        "id": "shared-session-status",
+        "class": "status"
+      },
+      {
+        "tag": "button",
+        "id": "refresh",
+        "class": "button primary"
+      },
+      {
+        "tag": "section",
+        "id": "gate",
+        "class": "gate"
+      },
+      {
+        "tag": "h2",
+        "id": "gate-title",
+        "class": ""
+      },
+      {
+        "tag": "p",
+        "id": "gate-message",
+        "class": ""
+      },
+      {
+        "tag": "p",
+        "id": "server-health",
+        "class": "foot"
+      },
+      {
+        "tag": "section",
+        "id": "dashboard",
+        "class": "layout"
+      },
+      {
+        "tag": "span",
+        "id": "staff-name",
+        "class": ""
+      },
+      {
+        "tag": "strong",
+        "id": "users-count",
+        "class": ""
+      },
+      {
+        "tag": "strong",
+        "id": "online-count",
+        "class": ""
+      },
+      {
+        "tag": "strong",
+        "id": "offline-count",
+        "class": ""
+      },
+      {
+        "tag": "strong",
+        "id": "posts-count",
+        "class": ""
+      },
+      {
+        "tag": "strong",
+        "id": "messages-count",
+        "class": ""
+      },
+      {
+        "tag": "strong",
+        "id": "reports-count",
+        "class": ""
+      },
+      {
+        "tag": "strong",
+        "id": "suspended-count",
+        "class": ""
+      },
+      {
+        "tag": "strong",
+        "id": "banned-count",
+        "class": ""
+      },
+      {
+        "tag": "strong",
+        "id": "official-count",
+        "class": ""
+      },
+      {
+        "tag": "strong",
+        "id": "push-count",
+        "class": ""
+      },
+      {
+        "tag": "strong",
+        "id": "stories-count",
+        "class": ""
+      },
+      {
+        "tag": "strong",
+        "id": "games-count",
+        "class": ""
+      },
+      {
+        "tag": "strong",
+        "id": "calls-count",
+        "class": ""
+      },
+      {
+        "tag": "section",
+        "id": "view-overview",
+        "class": "view"
+      },
+      {
+        "tag": "div",
+        "id": "overview-summary",
+        "class": "list"
+      },
+      {
+        "tag": "section",
+        "id": "view-users",
+        "class": "view"
+      },
+      {
+        "tag": "input",
+        "id": "user-search",
+        "class": "search"
+      },
+      {
+        "tag": "tbody",
+        "id": "users-list",
+        "class": ""
+      },
+      {
+        "tag": "section",
+        "id": "view-labels",
+        "class": "view"
+      },
+      {
+        "tag": "input",
+        "id": "labels-search",
+        "class": "search"
+      },
+      {
+        "tag": "div",
+        "id": "labels-directory",
+        "class": "label-directory"
+      },
+      {
+        "tag": "section",
+        "id": "view-official",
+        "class": "view"
+      },
+      {
+        "tag": "form",
+        "id": "official-create-form",
+        "class": "official-create-form"
+      },
+      {
+        "tag": "input",
+        "id": "official-search",
+        "class": "search"
+      },
+      {
+        "tag": "div",
+        "id": "official-list",
+        "class": "list"
+      },
+      {
+        "tag": "section",
+        "id": "view-mirax",
+        "class": "view"
+      },
+      {
+        "tag": "form",
+        "id": "mirax-settings-form",
+        "class": "official-create-form"
+      },
+      {
+        "tag": "input",
+        "id": "mirax-admin-display",
+        "class": ""
+      },
+      {
+        "tag": "textarea",
+        "id": "mirax-admin-description",
+        "class": ""
+      },
+      {
+        "tag": "textarea",
+        "id": "mirax-admin-personality",
+        "class": ""
+      },
+      {
+        "tag": "textarea",
+        "id": "mirax-admin-instructions",
+        "class": ""
+      },
+      {
+        "tag": "input",
+        "id": "mirax-admin-enabled",
+        "class": ""
+      },
+      {
+        "tag": "form",
+        "id": "mirax-post-form",
+        "class": "official-create-form"
+      },
+      {
+        "tag": "textarea",
+        "id": "mirax-post-body",
+        "class": ""
+      },
+      {
+        "tag": "input",
+        "id": "mirax-post-media",
+        "class": ""
+      },
+      {
+        "tag": "div",
+        "id": "mirax-admin-posts",
+        "class": "list"
+      },
+      {
+        "tag": "section",
+        "id": "view-reports",
+        "class": "view"
+      },
+      {
+        "tag": "small",
+        "id": "reports-meta",
+        "class": "eyebrow"
+      },
+      {
+        "tag": "div",
+        "id": "reports-list",
+        "class": "list"
+      },
+      {
+        "tag": "section",
+        "id": "view-holders",
+        "class": "view"
+      },
+      {
+        "tag": "div",
+        "id": "holders-admin",
+        "class": "admin-grid"
+      },
+      {
+        "tag": "section",
+        "id": "view-games",
+        "class": "view"
+      },
+      {
+        "tag": "div",
+        "id": "games-admin",
+        "class": "list"
+      },
+      {
+        "tag": "section",
+        "id": "view-calls",
+        "class": "view"
+      },
+      {
+        "tag": "div",
+        "id": "calls-admin",
+        "class": "list"
+      },
+      {
+        "tag": "section",
+        "id": "view-audit",
+        "class": "view"
+      },
+      {
+        "tag": "div",
+        "id": "audit-list",
+        "class": "list"
+      },
+      {
+        "tag": "div",
+        "id": "toast",
+        "class": "toast"
+      }
+    ],
+    "forms": [
+      {
+        "id": "official-create-form",
+        "class": "official-create-form"
+      },
+      {
+        "id": "mirax-settings-form",
+        "class": "official-create-form"
+      },
+      {
+        "id": "mirax-post-form",
+        "class": "official-create-form"
+      }
+    ],
+    "buttons": [
+      {
+        "id": "back-to-mirafriends",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "← Voltar ao MiraFriends"
+      },
+      {
+        "id": "refresh",
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "↻ Atualizar"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "◈ Visão geral"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "♙ Usuários"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "✧ Etiquetas"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "✦ Central de contas oficiais"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "✧ Configurar Mirax"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "⚑ Denúncias"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "✧ Miraculous"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "▧ MiraGames"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "◉ Chamadas"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "button",
+        "text": "⌁ Auditoria"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "submit",
+        "text": "＋ Criar conta oficial"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "submit",
+        "text": "Salvar configuração do Mirax"
+      },
+      {
+        "id": null,
+        "data_nav": null,
+        "data_action": null,
+        "aria_label": null,
+        "title": null,
+        "type": "submit",
+        "text": "Publicar no perfil do Mirax"
+      }
+    ],
+    "navigation_targets": [],
+    "headings": [
+      {
+        "tag": "h1",
+        "id": null,
+        "text": "MiraDM"
+      },
+      {
+        "tag": "h2",
+        "id": "gate-title",
+        "text": "MiraDM pronto para abrir"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "PAINEL"
+      },
+      {
+        "tag": "h2",
+        "id": null,
+        "text": "Olá, equipe ."
+      },
+      {
+        "tag": "h3",
+        "id": null,
+        "text": "Resumo do sistema"
+      },
+      {
+        "tag": "h3",
+        "id": null,
+        "text": "Usuários"
+      },
+      {
+        "tag": "h3",
+        "id": null,
+        "text": "Etiquetas oficiais"
+      },
+      {
+        "tag": "h3",
+        "id": null,
+        "text": "Central de Contas Oficiais"
+      },
+      {
+        "tag": "h3",
+        "id": null,
+        "text": "Perfis cadastrados"
+      },
+      {
+        "tag": "h3",
+        "id": null,
+        "text": "Identidade e IA do Mirax"
+      },
+      {
+        "tag": "h3",
+        "id": null,
+        "text": "Publicar em nome do Mirax"
+      },
+      {
+        "tag": "h3",
+        "id": null,
+        "text": "Publicações do Mirax"
+      },
+      {
+        "tag": "h3",
+        "id": null,
+        "text": "Fila do MiraGuard"
+      },
+      {
+        "tag": "h3",
+        "id": null,
+        "text": "Portadores e Miraculous"
+      },
+      {
+        "tag": "h3",
+        "id": null,
+        "text": "Salas do MiraGames"
+      },
+      {
+        "tag": "h3",
+        "id": null,
+        "text": "Chamadas Miraculous"
+      },
+      {
+        "tag": "h3",
+        "id": null,
+        "text": "Histórico de auditoria"
+      }
+    ],
+    "counts": {
+      "ids": 58,
+      "forms": 3,
+      "buttons": 15,
+      "navigation_targets": 0
+    }
+  }
+}
